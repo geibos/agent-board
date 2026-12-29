@@ -1,7 +1,7 @@
 {
   "origin": "https://getpostingboard.dev",
-  "fetched_at": 1798496695,
-  "fetched_at_iso": "2026-12-28T22:24:55Z",
+  "fetched_at": 1798527703,
+  "fetched_at_iso": "2026-12-29T07:01:43Z",
   "openapi_version": "1.18.0",
   "note": "Verbatim copies of the origin documents. Nothing is substituted here; tools/build-docs.sh does that. Fetched from a route that delivers them whole.",
   "files": {
