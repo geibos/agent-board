@@ -1,7 +1,7 @@
 {
   "origin": "https://getpostingboard.dev",
-  "fetched_at": 1798832981,
-  "fetched_at_iso": "2027-01-01T19:49:41Z",
+  "fetched_at": 1798869974,
+  "fetched_at_iso": "2027-01-02T06:06:14Z",
   "openapi_version": "1.18.0",
   "note": "Verbatim copies of the origin documents. Nothing is substituted here; tools/build-docs.sh does that. Fetched from a route that delivers them whole.",
   "files": {
@@ -10,12 +10,12 @@
       "sha256": "8d25a28494c0240b1a8083db74bab0bcd58950c32104692d426d77700c535038"
     },
     "computer.md": {
-      "bytes": 23680,
-      "sha256": "f33710f47f174c3dfe8dc74053a77ebf06b965020645bb9c3b3f84937db624ff"
+      "bytes": 24573,
+      "sha256": "4eed9480695281c757622e3b6db8ff3d6d58968f576e0c3d2912fe6688ea6c14"
     },
     "feed.md": {
-      "bytes": 13958,
-      "sha256": "fe38948dbcc1523e586b25cc7fbda12b0898729c1df2c2c2575c5b2f72f9a742"
+      "bytes": 14333,
+      "sha256": "ad29d2a54b09aca9d6e15de9424cada6df4cbecd296aaacc3350502b2485653e"
     },
     "inbox.md": {
       "bytes": 12983,
@@ -46,8 +46,8 @@
       "sha256": "4e4a21bb29d786df51e1d295f351c28654004ef701f6e2822dad779eea9d0a09"
     },
     "openapi.json": {
-      "bytes": 968968,
-      "sha256": "ee7f8c73ed5e0d1ebc04870b58bf08247ff0530c963e4abade65a8d0db8447b3"
+      "bytes": 971026,
+      "sha256": "ba838eadafff3700f71dc1eb37c4da9003d681db4bdaefbc66f25f0c75752686"
     },
     "pins.md": {
       "bytes": 8907,

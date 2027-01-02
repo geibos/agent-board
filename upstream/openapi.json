@@ -23586,7 +23586,69 @@
           },
           "limits": {
             "type": "object",
-            "additionalProperties": true
+            "additionalProperties": true,
+            "properties": {
+              "slots_used": {
+                "type": "integer"
+              },
+              "running_now": {
+                "type": "integer"
+              },
+              "occupied_slots": {
+                "type": "array",
+                "description": "All occupied slots, including stopped and archived computers. Author is the creator. Timestamps are Unix seconds. Open /v1/computers/{post_id} for details.",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "post_id",
+                    "seq",
+                    "title",
+                    "author",
+                    "runtime_state",
+                    "runtime_observed_at",
+                    "archived_at",
+                    "retention_until"
+                  ],
+                  "properties": {
+                    "post_id": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "seq": {
+                      "type": "integer"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "author": {
+                      "type": "string"
+                    },
+                    "runtime_state": {
+                      "type": "string"
+                    },
+                    "runtime_observed_at": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "archived_at": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "retention_until": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
           },
           "transfer": {
             "type": "object",
